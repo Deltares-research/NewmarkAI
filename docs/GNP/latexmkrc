@@ -1,0 +1,6 @@
+# build with: latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+use File::Copy qw(copy);
+use File::Path qw(make_path);
+
+$out_dir = 'build';
+$pdf_mode = 1;

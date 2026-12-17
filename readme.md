@@ -67,5 +67,5 @@ python GNN/train.py --model fno \
 
 ### Evaluation
 
-To evaluate the trained models, the code in `NewmarkAI/evaluate.py` should be run (see [run_eval](./run_eval)).
+To evaluate the trained models, the code in `NewmarkAI/evaluate.py` should be run (see [run_eval](./run_eval.sh)).
 
